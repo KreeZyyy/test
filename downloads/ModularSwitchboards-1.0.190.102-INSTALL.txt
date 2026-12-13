@@ -1,0 +1,17 @@
+MODULAR SWITCHBOARDS 1.0.190.102 — DOWNLOAD GUIDE
+
+RUNTIME-INSTALL.zip is the game installation. It contains ModularSwitchboards/Assemblies/ModularSwitchboards.dll.
+SOURCE-CODE.zip contains the source project and deliberately excludes the compiled DLL. Extracting it over an older installation can update About.xml while leaving the old DLL in place. Use the runtime package for playing.
+
+SECURITY STATUS — NOT RESOLVED
+Windows Defender reported Trojan:Script/Ulthar.A!ml on the original runtime ZIP. These clearly named downloads are BYTE-FOR-BYTE IDENTICAL to the previously published102 archives. Renaming or uploading them again does not clear an antivirus detection. No Defender scan or Microsoft false-positive verdict is available. If Defender blocks the file, keep it quarantined pending review; do not disable protection or add exclusions based on this guide.
+
+Provenance checked: archive SHA256/CRC, original published Git blob, and static comparison of4476 DLL method bodies plus the full119-resource section against a fresh source rebuild. These checks confirm build consistency, not safety. See PROVENANCE-REVIEW.txt and SHA256SUMS.txt. Microsoft review: https://www.microsoft.com/en-us/wdsi/filesubmission . Submit the exact flagged file, threat label and hashes.
+
+INSTALLATION AFTER THE SECURITY ALERT IS RESOLVED
+1. Exit Stationeers completely.
+2. Extract the ModularSwitchboards folder from RUNTIME-INSTALL.zip to your LaunchPad mod installation folder. The Assemblies/ModularSwitchboards.dll file must be replaced as well as About.xml.
+3. Enable LibConstructReloaded (Workshop3751750326). The mod declares DependsOn and ModSide Both.
+4. Restart through LaunchPad. The supported busbars are6/8/10terminals, costing2/3/4kits and occupying3/4/5DIN positions.
+
+Original download paths and old releases are preserved. No new gameplay build or antivirus fix is claimed by this upload.

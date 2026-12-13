@@ -1,0 +1,22 @@
+Modular Switchboards102 Defender report review
+Date:2026-12-13
+User-reported detection:Trojan:Script/Ulthar.A!ml
+Published ZIP:ModularSwitchboards-1.0.190.102-busbar-8-10-test.zip
+ZIP SHA256:e987e215994a85b894c59da6aea28298decad0c35bdf50f8fcf77f32543602b4
+Pinned GitHub commit:6a804806392d8a20c6cce3f30d05f52f16b5acbd
+Git blob SHA:d2bd01751ee917753b92b1e8a60d4a40e7897893 verified against pinned published tree.
+
+Archive CRC and expected SHA256 match. Five entries:About/About.xml,About/Preview.png,About/thumb.png,Assemblies/ModularSwitchboards.dll,GameData/electronics.xml. No standalone executable scripts or extra DLLs.
+
+Assembly version: 1.0.190.102
+DLL SHA256: FE55946280D34C92BA0CBBC26C632B6CFC1A1341355C2ADA9EF0A54860F341A7
+Compared method bodies: 4476; all IL matches fresh source rebuild
+P/Invoke methods: 0
+CLR flags: ILOnly
+Embedded resource count: 119; full resource section byte-identical fresh rebuild
+Assembly references: mscorlib, UnityEngine.CoreModule, Assembly-CSharp, UnityEngine.PhysicsModule, System.Core, LibConstruct, System.Xml, UnityEngine.AnimationModule, UnityEngine.TextRenderingModule, UnityEngine.ParticleSystemModule, 0Harmony, System, UnityEngine.AudioModule, UniTask, LaunchPadBooster, UnityEngine.ImageConversionModule, UnityEngine.InputLegacyModule, System.IO.Compression.FileSystem
+This is build provenance/static consistency, not a Defender scan or proof of safety.
+
+A limited source-text check found no PowerShell/cmd execution,Process.Start,DllImport,VirtualAlloc,WriteProcessMemory,registry startup/persistence,or WebClient/HttpClient downloader calls in Source. This is not a full security audit.
+No antivirus scanner or Windows Defender available in this Linux environment. No file was uploaded to third-party scanners. The alert is not resolved and false-positive status is not established. Do not treat archive identity, successful build,or matching IL as proof of safety.
+Next step:Microsoft Security Intelligence file submission for malware/incorrect-detection review:https://www.microsoft.com/en-us/wdsi/filesubmission . Submit the exact flagged ZIP or its DLL,including the hashes and reported detection. Do not rename/encrypt/repackage or add Defender exclusions as a substitute for review. Original published ZIP remains unchanged.
